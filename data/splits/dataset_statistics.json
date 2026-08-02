@@ -1,0 +1,134 @@
+{
+  "data_cleaning_summary": {
+    "initial_rows": 69870,
+    "missing_text_removed": 0,
+    "missing_label_removed": 0,
+    "empty_text_removed": 0,
+    "invalid_label_removed": 0,
+    "duplicates_removed": 5,
+    "final_cleaned_rows": 69865
+  },
+  "overall_cleaned_dataset": {
+    "label_distribution": {
+      "total_samples": 69865,
+      "distribution": {
+        "Negative": {
+          "label_code": 0,
+          "count": 21370,
+          "percentage": 30.59
+        },
+        "Neutral": {
+          "label_code": 1,
+          "count": 27461,
+          "percentage": 39.31
+        },
+        "Positive": {
+          "label_code": 2,
+          "count": 21034,
+          "percentage": 30.11
+        }
+      }
+    },
+    "length_statistics": {
+      "char_length": {
+        "min": 4,
+        "mean": 109.86,
+        "median": 112.0,
+        "p90": 142.0,
+        "p95": 184.0,
+        "p99": 238.0,
+        "max": 270
+      },
+      "word_length": {
+        "min": 1,
+        "mean": 19.14,
+        "median": 19.0,
+        "p90": 27.0,
+        "p95": 30.0,
+        "p99": 39.0,
+        "max": 51
+      }
+    }
+  },
+  "splits": {
+    "train": {
+      "count": 55892,
+      "percentage": 80.0,
+      "label_distribution": {
+        "total_samples": 55892,
+        "distribution": {
+          "Negative": {
+            "label_code": 0,
+            "count": 17096,
+            "percentage": 30.59
+          },
+          "Neutral": {
+            "label_code": 1,
+            "count": 21969,
+            "percentage": 39.31
+          },
+          "Positive": {
+            "label_code": 2,
+            "count": 16827,
+            "percentage": 30.11
+          }
+        }
+      }
+    },
+    "validation": {
+      "count": 6986,
+      "percentage": 10.0,
+      "label_distribution": {
+        "total_samples": 6986,
+        "distribution": {
+          "Negative": {
+            "label_code": 0,
+            "count": 2137,
+            "percentage": 30.59
+          },
+          "Neutral": {
+            "label_code": 1,
+            "count": 2746,
+            "percentage": 39.31
+          },
+          "Positive": {
+            "label_code": 2,
+            "count": 2103,
+            "percentage": 30.1
+          }
+        }
+      }
+    },
+    "test": {
+      "count": 6987,
+      "percentage": 10.0,
+      "label_distribution": {
+        "total_samples": 6987,
+        "distribution": {
+          "Negative": {
+            "label_code": 0,
+            "count": 2137,
+            "percentage": 30.59
+          },
+          "Neutral": {
+            "label_code": 1,
+            "count": 2746,
+            "percentage": 39.3
+          },
+          "Positive": {
+            "label_code": 2,
+            "count": 2104,
+            "percentage": 30.11
+          }
+        }
+      }
+    }
+  },
+  "data_leakage_check": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0,
+    "total_leakage": 0
+  },
+  "notes": "Text truncation was NOT performed during this preprocessing pipeline."
+}
