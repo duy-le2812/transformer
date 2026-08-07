@@ -1,134 +1,113 @@
 {
-  "data_cleaning_summary": {
-    "initial_rows": 69870,
-    "missing_text_removed": 0,
-    "missing_label_removed": 0,
-    "empty_text_removed": 0,
-    "invalid_label_removed": 0,
-    "duplicates_removed": 5,
-    "final_cleaned_rows": 69865
+  "dataset_name": "TweetEval Sentiment",
+  "source": "data/raw/tweeteval",
+  "original_sample_count": 59899,
+  "final_sample_count": 59869,
+  "removed_sample_count": 30,
+  "random_seed": 42,
+  "split_ratio": {
+    "train": 0.65,
+    "validation": 0.15,
+    "test": 0.2
   },
-  "overall_cleaned_dataset": {
-    "label_distribution": {
-      "total_samples": 69865,
-      "distribution": {
-        "Negative": {
-          "label_code": 0,
-          "count": 21370,
-          "percentage": 30.59
-        },
-        "Neutral": {
-          "label_code": 1,
-          "count": 27461,
-          "percentage": 39.31
-        },
-        "Positive": {
-          "label_code": 2,
-          "count": 21034,
-          "percentage": 30.11
-        }
-      }
+  "overall_distribution": {
+    "negative": {
+      "count": 11375,
+      "percentage": 19.0
     },
-    "length_statistics": {
-      "char_length": {
-        "min": 4,
-        "mean": 109.86,
-        "median": 112.0,
-        "p90": 142.0,
-        "p95": 184.0,
-        "p99": 238.0,
-        "max": 270
-      },
-      "word_length": {
-        "min": 1,
-        "mean": 19.14,
-        "median": 19.0,
-        "p90": 27.0,
-        "p95": 30.0,
-        "p99": 39.0,
-        "max": 51
-      }
+    "neutral": {
+      "count": 27460,
+      "percentage": 45.87
+    },
+    "positive": {
+      "count": 21034,
+      "percentage": 35.13
     }
   },
-  "splits": {
+  "split_distribution": {
     "train": {
-      "count": 55892,
-      "percentage": 80.0,
-      "label_distribution": {
-        "total_samples": 55892,
-        "distribution": {
-          "Negative": {
-            "label_code": 0,
-            "count": 17096,
-            "percentage": 30.59
-          },
-          "Neutral": {
-            "label_code": 1,
-            "count": 21969,
-            "percentage": 39.31
-          },
-          "Positive": {
-            "label_code": 2,
-            "count": 16827,
-            "percentage": 30.11
-          }
-        }
+      "total_count": 38914,
+      "negative": {
+        "count": 7393,
+        "percentage": 19.0
+      },
+      "neutral": {
+        "count": 17849,
+        "percentage": 45.87
+      },
+      "positive": {
+        "count": 13672,
+        "percentage": 35.13
       }
     },
     "validation": {
-      "count": 6986,
-      "percentage": 10.0,
-      "label_distribution": {
-        "total_samples": 6986,
-        "distribution": {
-          "Negative": {
-            "label_code": 0,
-            "count": 2137,
-            "percentage": 30.59
-          },
-          "Neutral": {
-            "label_code": 1,
-            "count": 2746,
-            "percentage": 39.31
-          },
-          "Positive": {
-            "label_code": 2,
-            "count": 2103,
-            "percentage": 30.1
-          }
-        }
+      "total_count": 8980,
+      "negative": {
+        "count": 1706,
+        "percentage": 19.0
+      },
+      "neutral": {
+        "count": 4119,
+        "percentage": 45.87
+      },
+      "positive": {
+        "count": 3155,
+        "percentage": 35.13
       }
     },
     "test": {
-      "count": 6987,
-      "percentage": 10.0,
-      "label_distribution": {
-        "total_samples": 6987,
-        "distribution": {
-          "Negative": {
-            "label_code": 0,
-            "count": 2137,
-            "percentage": 30.59
-          },
-          "Neutral": {
-            "label_code": 1,
-            "count": 2746,
-            "percentage": 39.3
-          },
-          "Positive": {
-            "label_code": 2,
-            "count": 2104,
-            "percentage": 30.11
-          }
-        }
+      "total_count": 11975,
+      "negative": {
+        "count": 2276,
+        "percentage": 19.01
+      },
+      "neutral": {
+        "count": 5492,
+        "percentage": 45.86
+      },
+      "positive": {
+        "count": 4207,
+        "percentage": 35.13
       }
     }
   },
-  "data_leakage_check": {
-    "train_val_overlap": 0,
-    "train_test_overlap": 0,
-    "val_test_overlap": 0,
-    "total_leakage": 0
+  "audit_reasons": {
+    "duplicates": 30,
+    "empty_text": 0,
+    "missing_text": 0,
+    "invalid_label": 0,
+    "malformed_record": 0,
+    "other": 0
   },
-  "notes": "Text truncation was NOT performed during this preprocessing pipeline."
+  "data_leakage": {
+    "train_val_overlap_count": 0,
+    "train_test_overlap_count": 0,
+    "val_test_overlap_count": 0,
+    "total_leakage_count": 0,
+    "examples": {
+      "train_val": [],
+      "train_test": [],
+      "val_test": []
+    }
+  },
+  "text_length_statistics": {
+    "character_length": {
+      "min": 6,
+      "mean": 103.64,
+      "median": 110.0,
+      "p90": 137.0,
+      "p95": 140.0,
+      "p99": 149.0,
+      "max": 200
+    },
+    "word_length": {
+      "min": 1,
+      "mean": 18.35,
+      "median": 19.0,
+      "p90": 25.0,
+      "p95": 27.0,
+      "p99": 29.0,
+      "max": 35
+    }
+  }
 }
